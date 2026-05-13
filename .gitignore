@@ -1,0 +1,43 @@
+# Audio samples (often large, often confidential)
+samples/
+*.wav
+*.flac
+*.aiff
+*.mp3
+*.m4a
+*.mov
+*.mp4
+
+# Model checkpoints
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Output
+output/
+out/
+results/
